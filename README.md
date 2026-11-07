@@ -1,11 +1,15 @@
-# 💳 Predicting Credit Card Fraud — Kaggle Playground S6E11
+# 💳 Predicting-Credit-Card_Fraud
 
-My solution for the Kaggle competition [Playground Series – Season 6, Episode 11](https://www.kaggle.com/competitions/playground-series-s6e11).
+[![Kaggle](https://img.shields.io/badge/Kaggle-Playground%20S6E11-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/competitions/playground-series-s6e11)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pamudu-Siriwardhana/Predicting-Credit-Card_Fraud/blob/main/notebooks/02_baseline.ipynb)
+
+Credit card fraud detection for Kaggle Playground S6E11, using gradient boosting models (LightGBM, XGBoost, CatBoost) and ensembling, scored by ROC AUC.
 
 ## 📌 Overview
 
 | | |
 |---|---|
+| **Competition** | [Playground Series – Season 6, Episode 11](https://www.kaggle.com/competitions/playground-series-s6e11) |
 | **Task** | Binary classification: predict the probability that a transaction is fraudulent (`is_fraud`) |
 | **Metric** | Area under the ROC curve (ROC AUC) |
 | **Data** | Synthetic tabular data generated from the *Credit Card Fraud Detection 2026* dataset (53 columns) |
@@ -15,7 +19,7 @@ My solution for the Kaggle competition [Playground Series – Season 6, Episode 
 ## 📂 Repository structure
 
 ```
-kaggle-s6e11-fraud/
+Predicting-Credit-Card_Fraud/
 ├── notebooks/
 │   ├── 01_eda.ipynb          # Exploratory data analysis
 │   ├── 02_baseline.ipynb     # LightGBM baseline with 5-fold CV
@@ -24,6 +28,7 @@ kaggle-s6e11-fraud/
 │   └── 05_ensemble.ipynb     # Blending and stacking
 ├── experiments.md            # Log of every experiment and its score
 ├── requirements.txt
+├── .gitignore
 └── README.md
 ```
 
@@ -71,6 +76,10 @@ files.upload()  # upload kaggle.json
 ## 🛠️ Tech stack
 
 Python · pandas · NumPy · scikit-learn · LightGBM · XGBoost · CatBoost · Optuna · Google Colab
+
+## 👤 Author
+
+**Pamudu Siriwardhana** · [GitHub](https://github.com/Pamudu-Siriwardhana)
 
 ## 📜 Acknowledgements
 
